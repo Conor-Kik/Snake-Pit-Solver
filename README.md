@@ -6,6 +6,10 @@ The Snake Pit puzzle is a region-division logic puzzle in which a grid must be p
 
 The code is intended as supplementary teaching material for a paper on using the Snake Pit puzzle to teach formulation choice and comparative modelling in integer programming.
 
+This repository contains the Python implementations accompanying
+[*Teaching Advanced Integer Programming Through the Snake Pit Puzzle*](https://doi.org/10.1287/ited.2026.0244)
+by Conor Kikkert and Michael Forbes.
+
 Puzzle source and rules:  
 https://www.gmpuzzles.com/blog/category/regiondivision/snake-pit/
 
